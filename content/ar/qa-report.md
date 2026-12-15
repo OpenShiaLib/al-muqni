@@ -5,7 +5,7 @@
 | metric | value |
 |---|---|
 | chapters | 385 |
-| blocks | 2919 |
+| blocks | 2579 |
 | source → extracted chars | 733,501 → 733,508 (0.0% lost) |
 | print page markers | 847 |
 | footnote refs / bodies | 24 / 24 |
@@ -17,7 +17,7 @@
 ## Warnings (3)
 
 - 3 paragraph(s) shorter than 12 chars — check for fragments
-- 70 chapter(s) with <=2 blocks
+- 76 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: تعريف مرکز
 
 ---
